@@ -10,8 +10,8 @@
 #
 # Variables CI/CD à définir dans GitLab (Settings > CI/CD > Variables) :
 #   ALWAYSDATA_ACCOUNT   nom du compte alwaysdata (ex. archive2046)
-#   ALWAYSDATA_SITE_ID   identifiant numérique du site Node.js (visible dans l'URL de l'admin)
-#   ALWAYSDATA_API_KEY   jeton d'API (Profil > Tokens)              → Masked, Protected
+#   ALWAYSDATA_SITE_ID   (facultatif) identifiant numérique du site Node.js
+#   ALWAYSDATA_API_KEY   (facultatif) jeton d'API, Masked + Protected ; sans lui, redémarrage par SSH
 #   SSH_PRIVATE_KEY      clé privée d'un utilisateur SSH (type File) → Protected
 #   SSH_KNOWN_HOSTS      sortie de : ssh-keyscan ssh-<compte>.alwaysdata.net → Protected
 #   APP_DIR (facultatif) dossier du site sur le serveur, /home/<compte>/musee par défaut
@@ -74,7 +74,7 @@ deployer:
   environment:
     name: production
   before_script:
-    - test -n "$ALWAYSDATA_ACCOUNT" -a -n "$ALWAYSDATA_SITE_ID" -a -n "$ALWAYSDATA_API_KEY" || { echo "Variables alwaysdata manquantes (voir docs/deploiement.md)"; exit 1; }
+    - test -n "$ALWAYSDATA_ACCOUNT" || { echo "Variable ALWAYSDATA_ACCOUNT manquante (voir docs/deploiement.md)"; exit 1; }
     - test -n "$SSH_PRIVATE_KEY" -a -n "$SSH_KNOWN_HOSTS" || { echo "SSH_PRIVATE_KEY ou SSH_KNOWN_HOSTS manquant"; exit 1; }
     - apt-get update -qq && apt-get install -y -qq openssh-client rsync curl > /dev/null
     - mkdir -p ~/.ssh && chmod 700 ~/.ssh
@@ -91,10 +91,15 @@ deployer:
       --exclude '.git/' --exclude 'node_modules/' --exclude 'data/' --exclude '.npm/' --exclude '.env'
       ./ "$ALWAYSDATA_ACCOUNT@$SSH_HOST:$APP_DIR/"
     - $SSH "$ALWAYSDATA_ACCOUNT@$SSH_HOST" "cd '$APP_DIR' && npm ci --omit=dev --no-audit --no-fund"
-    # Redémarrage du site par l'API alwaysdata (authentification Basic : clé + nom du compte).
-    - >
-      curl -sf -X POST --basic --user "$ALWAYSDATA_API_KEY account=$ALWAYSDATA_ACCOUNT:"
-      "https://api.alwaysdata.com/v1/site/$ALWAYSDATA_SITE_ID/restart/"
-    - echo "Déployé dans $APP_DIR et site $ALWAYSDATA_SITE_ID redémarré."
+    # Redémarrage : par l'API si un jeton est fourni (il exige la double authentification
+    # chez alwaysdata), sinon en arrêtant le processus Node : alwaysdata relance le site
+    # à la requête suivante.
+    - |
+      if [ -n "$ALWAYSDATA_API_KEY" ] && [ -n "$ALWAYSDATA_SITE_ID" ]; then
+        curl -sf -X POST --basic --user "$ALWAYSDATA_API_KEY account=$ALWAYSDATA_ACCOUNT:" "https://api.alwaysdata.com/v1/site/$ALWAYSDATA_SITE_ID/restart/"
+      else
+        $SSH "$ALWAYSDATA_ACCOUNT@$SSH_HOST" "pkill -u \$(id -u) -f '[n]ode server.js' && echo 'Processus Node arrêté' || echo 'Aucun processus Node en cours'"
+      fi
+    - echo "Déployé dans $APP_DIR."
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_COMMIT_BRANCH == "main"

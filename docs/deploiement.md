@@ -5,7 +5,7 @@
 ```
 push ──> verifier (npm ci, démarrage, pages en 200, 404, visite témoin dans /stats)
              │
-             └── sur main seulement ──> deployer (rsync via SSH, npm ci sur le serveur, redémarrage par l'API)
+             └── sur main seulement ──> deployer (rsync via SSH, npm ci sur le serveur, redémarrage du site)
 ```
 
 Pourquoi pas GitLab Pages : Pages ne sert que des fichiers statiques. Le compteur de visites (`/stats`, exigé pour le défi « Conforme by design ») et les images de partage générées par le serveur ne fonctionneraient plus.
@@ -26,7 +26,7 @@ Pourquoi pas GitLab Pages : Pages ne sert que des fichiers statiques. Le compteu
    - **Forcer le HTTPS** dans l'onglet SSL du site.
    - Noter l'**identifiant du site**, le nombre dans l'URL de la page d'administration du site (`…/site/<id>/`).
 3. **Accès SSH**, dans Accès distant > SSH : activer l'utilisateur SSH du compte et autoriser la connexion par clé.
-4. **Jeton d'API** : Profil > Tokens > Créer un jeton. Le copier tout de suite.
+4. **Jeton d'API (facultatif)** : Profil > Tokens. alwaysdata exige d'activer la double authentification pour en créer un. Sans jeton, le pipeline redémarre le site en arrêtant le processus Node par SSH ; alwaysdata le relance à la requête suivante.
 
 ## 2. Clé SSH dédiée au déploiement
 
@@ -51,9 +51,9 @@ ssh-keyscan ssh-<compte>.alwaysdata.net
 | Variable | Valeur | Options |
 |---|---|---|
 | `ALWAYSDATA_ACCOUNT` | nom du compte | — |
-| `ALWAYSDATA_SITE_ID` | identifiant du site | — |
-| `ALWAYSDATA_API_KEY` | jeton d'API | Masked, Protected |
-| `SSH_PRIVATE_KEY` | contenu de `gitlab_musee` (la clé **privée**) | type **File**, Protected |
+| `ALWAYSDATA_SITE_ID` *(facultatif, avec le jeton)* | identifiant du site | — |
+| `ALWAYSDATA_API_KEY` *(facultatif)* | jeton d'API | Masked, Protected |
+| `SSH_PRIVATE_KEY` | contenu de `gitlab_musee` (la clé **privée**) | type **File**, Visible (une clé multiligne ne peut pas être masquée), Protected |
 | `SSH_KNOWN_HOSTS` | sortie de `ssh-keyscan` | Protected |
 | `APP_DIR` *(facultatif)* | `/home/<compte>/musee` par défaut | — |
 
