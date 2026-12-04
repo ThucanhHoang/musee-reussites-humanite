@@ -4,8 +4,8 @@ Musée virtuel des réussites de l'Humanité 2006-2046, réalisé pendant la Nui
 
 Nous sommes en 2046 et la mémoire de l'Archive s'efface : un mur d'oubli recouvre les œuvres, et la réalité du musée se dérègle par endroits. Le visiteur restaure les souvenirs en jouant au casse-briques, enquête sur les anomalies, et Mémo, le gardien, l'accompagne.
 
-- **Site en ligne :** `[URL À COMPLÉTER APRÈS DÉPLOIEMENT]`
-- **Statistiques publiques :** `[URL]/stats`
+- **Site en ligne :** <https://psi-champ.alwaysdata.net>
+- **Statistiques publiques :** <https://psi-champ.alwaysdata.net/stats>
 
 ## Défis visés
 
@@ -31,7 +31,12 @@ npm start
 Variables d'environnement facultatives :
 - `PORT` : port d'écoute (3000 par défaut) ;
 - `BASE_URL` : URL publique utilisée dans les balises Open Graph ;
-- `DATA_DIR` : dossier du fichier de statistiques (`./data` par défaut).
+- `DATA_DIR` : dossier du fichier de statistiques (`./data` par défaut) ;
+- `IP` : adresse d'écoute (fournie par l'hébergeur ; sans elle, toutes les interfaces).
+
+## Déploiement
+
+Chaque push sur `main` du dépôt GitLab lance `.gitlab-ci.yml` : vérification du site, puis déploiement automatique sur alwaysdata. Mise en place pas à pas : [docs/deploiement.md](docs/deploiement.md).
 
 ## Architecture
 
