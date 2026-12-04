@@ -36,9 +36,18 @@ Dans le pack, ce design (engrenages, outils et barrière de chantier) annonce un
 - Le chantier rejoint notre récit : l'Archive s'efface, et le visiteur est le restaurateur qui la remet en état.
 - La barrière rayée rappelle aussi le mur de briques du casse-briques, juste en dessous.
 
-## Designs prévus après la mise en ligne
+## Designs ajoutés après la mise en ligne
 
-L'image d'aperçu de lien (Open Graph) et la carte utilisateur (prévue pour le certificat de restauration) affichent l'adresse du site. Brandak exige donc cette adresse avant l'export. Nous les ajouterons après le déploiement. D'ici là, les aperçus de lien utilisent des images générées par notre serveur (`/og/*.png`), aux mêmes couleurs.
+Ces deux designs affichent l'adresse du site : Brandak l'exige avant l'export. Nous les avons donc exportés une fois le site en ligne, avec l'adresse `psi-champ.alwaysdata.net` renseignée dans la marque.
+
+| Design Brandak | Fichier | Où le voir | Pourquoi ce choix |
+|---|---|---|---|
+| Image OG « Aperçu d'une page » : titre, slogan, adresse et logo (1200 × 630) | `public/assets/img/brandak/og.png` | Aperçu de lien du hall : coller <https://psi-champ.alwaysdata.net> dans Mastodon, Bluesky ou LinkedIn. L'image seule : <https://psi-champ.alwaysdata.net/og/default.png> | C'est la carte de visite du musée quand on partage le lien. Elle porte le nom, le slogan et l'adresse, aux couleurs de la marque. |
+| Carte utilisateur « Profil » : nom, rôle, photo, QR code (1080 × 1350) | `public/assets/img/brandak/certificat.png` | Certificat de restauration : restaurer les 4 œuvres d'une salle, puis « Voir mon certificat de restauration » | Voir ci-dessous. |
+
+**La carte utilisateur devient la signature du certificat.** Dans le pack, ce design présente une personne : son nom, son rôle, sa photo. Notre « personne » est Mémo, Gardien de l'Archive. Nous lui avons donné pour photo son propre portrait, le sablier-ADN aux yeux ronds dessiné dans `public/js/mascot.js`, exporté sur fond transparent. Sur le certificat, la carte est posée à gauche, comme un badge : c'est Mémo qui atteste la restauration, et le texte (« Nous certifions que… ») est à droite. Le QR code et l'adresse de la carte renvoient au musée : le certificat téléchargé ramène vers le site.
+
+Les autres pages (salles, œuvres, mur des préjugés) gardent une image d'aperçu générée par notre serveur (`/og/*.png`) aux mêmes couleurs, car elle doit afficher le titre propre à chaque page. Si la génération est impossible sur le serveur, ces pages utilisent aussi l'image Brandak.
 
 ## Cohérence visuelle
 

@@ -6,6 +6,7 @@ Nous sommes en 2046 et la mémoire de l'Archive s'efface : un mur d'oubli recouv
 
 - **Site en ligne :** <https://psi-champ.alwaysdata.net>
 - **Statistiques publiques :** <https://psi-champ.alwaysdata.net/stats>
+- **Pages à visiter pour chaque jury :** [docs/rendu.md](docs/rendu.md)
 
 ## Défis visés
 
@@ -14,9 +15,20 @@ Nous sommes en 2046 et la mémoire de l'Archive s'efface : un mur d'oubli recouv
 | Sujet national : musée des réussites | Hall, plan, 5 salles thématiques, 20 œuvres avec cartel |
 | Capgemini, « Casse-site » | Le mur d'oubli à casser sur chaque œuvre, et la salle bonus « Le mur des préjugés » |
 | CESI Saint-Nazaire, « Bug dans la matrice » | 7 anomalies cachées, carnet d'enquête (`/enquete`). Voir la section [Anomalies](#anomalies-à-lire-après-lévaluation) |
-| CESI Arras, « Mascotte d'antan » | Mémo, en bas à droite de chaque page |
-| IUT Bayonne, « Conforme by design » | `/mentions-legales`, `/confidentialite`, `/stats`, partage sans traceur, aucun cookie |
-| Brandak | Introduction (3 écrans), carnet d'enquête vide, page 404, salle non restaurée (design détourné). Voir `docs/note-brandak.md` |
+| CESI Arras, « Mascotte d'antan » | Mémo, en bas à droite de chaque page. Voir la section [Mascotte](#mascotte) |
+| IUT Bayonne, « Conforme by design » | `/mentions-legales`, `/confidentialite`, `/stats`, partage sans traceur, aucun cookie. Dossier : [docs/conformite.md](docs/conformite.md) |
+| Brandak | Introduction (3 écrans), carnet d'enquête vide, page 404, salle non restaurée (design détourné), aperçu de lien du hall, carte de Mémo sur le certificat. Voir [docs/note-brandak.md](docs/note-brandak.md) |
+
+## Mascotte
+
+Mémo, le gardien de l'Archive, accompagne la visite. Il réagit à l'entrée dans une salle, à une défaite au casse-briques, à une œuvre restaurée, à une anomalie trouvée et à l'inactivité (45 s). Ses répliques sont dans `public/content/mascot-lines.json`.
+
+Ses réglages s'ouvrent en cliquant sur lui :
+- **niveau de bavardage**, de « Discret » à « Insistant ». Au niveau « Insistant » (notre mode « à la Clippy »), il parle plus souvent et s'agite pour attirer l'attention ;
+- **silence** : il ne parle plus de lui-même, mais répond encore aux demandes d'indice ;
+- **réduire** : il ne garde que sa petite icône.
+
+Vérifié sur le site en ligne le 4 décembre 2026, au clavier seulement : passage au mode « Insistant », puis retour au mode « Discret ». Le réglage reste après un rechargement de la page.
 
 ## Lancer en local
 
@@ -73,7 +85,7 @@ Le musée contient **7 anomalies**, réparties dans 6 zones et de 3 natures diff
 | 4 | **Une inventrice pas encore née** | Salle Climat, cartel « Le ciment qui respire à l'envers » | Contradiction | Inès Moreau, « née en 2035 », aurait inventé le ciment en 2031. C'est un paradoxe temporel, cohérent avec le thème du voyage dans le futur. |
 | 5 | **Un trou noir pas si rond** | Salle Espace, image restaurée de « La première image d'un trou noir » | Visuelle | Le cartel parle d'un « anneau de lumière », mais l'image montre un anneau presque carré. Il faut restaurer l'œuvre pour pouvoir le voir. |
 | 6 | **Un copyright venu du passé** | Pied de page de la salle Société | Contradiction | Partout ailleurs le pied de page indique © 2046 ; ici, il affiche © 2026. Ce souvenir de notre présent s'est infiltré dans le futur. |
-| 7 | **Le gardien qui ne dort jamais** | Mémo, la mascotte | Comportement | À la première visite, Mémo affirme veiller « sans jamais dormir depuis 2006 ». Après 60 secondes d'inactivité, il avoue « je m'étais endormi ». L'anomalie ne devient signalable qu'après cet aveu : même le guide n'est pas digne de confiance. |
+| 7 | **Le gardien qui ne dort jamais** | Mémo, la mascotte | Comportement | À la première visite, Mémo affirme veiller « sans jamais dormir depuis 2006 ». Après 45 secondes d'inactivité, il avoue « je m'étais endormi ». L'anomalie ne devient signalable qu'après cet aveu : même le guide n'est pas digne de confiance. |
 
 ### Indices de Mémo
 

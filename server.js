@@ -165,6 +165,10 @@ app.get('/og/:key.png', async (req, res, next) => {
   const spec = ogSpec(req.params.key);
   if (!spec) return next();
   const brandak = path.join(PUBLIC, 'assets', 'img', 'brandak', 'og.png');
+  // Le hall et les pages génériques utilisent l'image Brandak (aux couleurs de la marque, avec l'URL du site).
+  if (req.params.key === 'default') {
+    return res.set('Cache-Control', 'public, max-age=86400').sendFile(brandak, (err) => err && next());
+  }
   try {
     if (!ogCache.has(req.params.key)) {
       if (!sharp) return res.sendFile(brandak, (err) => err && next());
