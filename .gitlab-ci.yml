@@ -23,6 +23,8 @@ stages:
 
 default:
   image: node:20-bookworm-slim
+  # Forge de l'IUT : on cible le runner Docker partagé (les runners y sont étiquetés).
+  tags: [docker]
 
 variables:
   npm_config_cache: "$CI_PROJECT_DIR/.npm"
