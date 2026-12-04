@@ -26,7 +26,7 @@ Pourquoi pas GitLab Pages : Pages ne sert que des fichiers statiques. Le compteu
    - **Forcer le HTTPS** dans l'onglet SSL du site.
    - Noter l'**identifiant du site**, le nombre dans l'URL de la page d'administration du site (`…/site/<id>/`).
 3. **Accès SSH**, dans Accès distant > SSH : activer l'utilisateur SSH du compte et autoriser la connexion par clé.
-4. **Jeton d'API (facultatif)** : Profil > Tokens. alwaysdata exige d'activer la double authentification pour en créer un. Sans jeton, le pipeline redémarre le site en arrêtant le processus Node par SSH ; alwaysdata le relance à la requête suivante.
+4. **Jeton d'API (facultatif)** : Profil > Tokens. alwaysdata exige d'activer la double authentification pour en créer un. Sans jeton, le site redémarre quand même : la CI écrit l'identifiant du commit dans `.deploy-id`, `server.js` le voit en 10 s au plus et s'arrête, et alwaysdata le relance à la requête suivante.
 
 ## 2. Clé SSH dédiée au déploiement
 

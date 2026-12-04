@@ -88,18 +88,27 @@ deployer:
     - $SSH "$ALWAYSDATA_ACCOUNT@$SSH_HOST" "mkdir -p '$APP_DIR'"
     - >
       rsync -az --delete -e "$SSH"
-      --exclude '.git/' --exclude 'node_modules/' --exclude 'data/' --exclude '.npm/' --exclude '.env'
+      --exclude '.git/' --exclude 'node_modules/' --exclude 'data/' --exclude '.npm/' --exclude '.env' --exclude '.deploy-id'
       ./ "$ALWAYSDATA_ACCOUNT@$SSH_HOST:$APP_DIR/"
     - $SSH "$ALWAYSDATA_ACCOUNT@$SSH_HOST" "cd '$APP_DIR' && npm ci --omit=dev --no-audit --no-fund"
-    # Redémarrage : par l'API si un jeton est fourni (il exige la double authentification
-    # chez alwaysdata), sinon en arrêtant le processus Node : alwaysdata relance le site
-    # à la requête suivante.
+    # Redémarrage. Le serveur web d'alwaysdata n'est pas la machine SSH : on écrit l'identifiant
+    # du commit dans .deploy-id, server.js le voit en 10 s au plus, s'arrête, et alwaysdata le
+    # relance à la requête suivante. Avec un jeton d'API (il exige la double authentification
+    # chez alwaysdata), on redémarre en plus tout de suite par l'API.
+    - $SSH "$ALWAYSDATA_ACCOUNT@$SSH_HOST" "echo '$CI_COMMIT_SHA' > '$APP_DIR/.deploy-id'"
     - |
       if [ -n "$ALWAYSDATA_API_KEY" ] && [ -n "$ALWAYSDATA_SITE_ID" ]; then
         curl -sf -X POST --basic --user "$ALWAYSDATA_API_KEY account=$ALWAYSDATA_ACCOUNT:" "https://api.alwaysdata.com/v1/site/$ALWAYSDATA_SITE_ID/restart/"
-      else
-        $SSH "$ALWAYSDATA_ACCOUNT@$SSH_HOST" "pkill -u \$(id -u) -f '[n]ode server.js' && echo 'Processus Node arrêté' || echo 'Aucun processus Node en cours'"
       fi
+    # Vérification : après au plus 30 s, le site répond (il a redémarré sur la nouvelle version).
+    - |
+      sleep 15
+      for i in $(seq 1 10); do
+        code=$(curl -s -o /dev/null -w '%{http_code}' "https://$ALWAYSDATA_ACCOUNT.alwaysdata.net/")
+        [ "$code" = "200" ] && break
+        sleep 3
+      done
+      echo "Site en ligne -> $code"; [ "$code" = "200" ]
     - echo "Déployé dans $APP_DIR."
   rules:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_COMMIT_BRANCH == "main"

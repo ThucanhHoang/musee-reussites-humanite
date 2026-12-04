@@ -193,3 +193,20 @@ const LISTEN_HOST = process.env.IP;
 const onListen = () => console.log(`L'Archive écoute sur http://${LISTEN_HOST || 'localhost'}:${PORT}`);
 if (LISTEN_HOST) app.listen(PORT, LISTEN_HOST, onListen);
 else app.listen(PORT, onListen);
+
+// Redémarrage après un déploiement : la CI écrit l'identifiant du commit dans .deploy-id.
+// Chez alwaysdata, le serveur web n'est pas la machine SSH : la CI ne peut pas arrêter le
+// processus elle-même. Il vérifie donc ce fichier toutes les 10 s et s'arrête s'il a changé ;
+// alwaysdata relance le site à la requête suivante. Sans ce fichier (en local), rien ne se passe.
+const DEPLOY_ID_FILE = path.join(__dirname, '.deploy-id');
+const readDeployId = () => { try { return fs.readFileSync(DEPLOY_ID_FILE, 'utf8').trim(); } catch { return null; } };
+const startDeployId = readDeployId();
+if (startDeployId) {
+  setInterval(() => {
+    const current = readDeployId();
+    if (current && current !== startDeployId) {
+      console.log(`Nouveau déploiement (${current}) : arrêt pour redémarrage.`);
+      process.exit(0);
+    }
+  }, 10_000).unref();
+}
