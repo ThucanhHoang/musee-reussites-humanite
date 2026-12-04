@@ -41,7 +41,10 @@ verifier:
     - npm ci
     # Syntaxe : serveur en CommonJS, scripts du navigateur en modules ES (vérifiés en .mjs).
     - for f in server.js lib/*.js scripts/*.js; do node --check "$f"; done
-    - for f in public/js/*.js; do cp "$f" /tmp/check.mjs && node --check /tmp/check.mjs || { echo "Erreur de syntaxe : $f"; exit 1; }; done
+    - |
+      for f in public/js/*.js; do
+        cp "$f" /tmp/check.mjs && node --check /tmp/check.mjs || { echo "Erreur de syntaxe dans $f"; exit 1; }
+      done
     - mkdir -p /tmp/data
     - PORT=3000 DATA_DIR=/tmp/data node server.js > /tmp/server.log 2>&1 &
     - |
