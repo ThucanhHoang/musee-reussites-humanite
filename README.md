@@ -4,8 +4,8 @@ Musée virtuel des réussites de l'Humanité 2006-2046, réalisé pendant la Nui
 
 Nous sommes en 2046 et la mémoire de l'Archive s'efface : un mur d'oubli recouvre les œuvres, et la réalité du musée se dérègle par endroits. Le visiteur restaure les souvenirs en jouant au casse-briques, enquête sur les anomalies, et Mémo, le gardien, l'accompagne.
 
-- **Site en ligne :** `[URL À COMPLÉTER APRÈS DÉPLOIEMENT]`
-- **Statistiques publiques :** `[URL]/stats`
+- **Site en ligne :** <https://psi-champ.alwaysdata.net>
+- **Statistiques publiques :** <https://psi-champ.alwaysdata.net/stats>
 
 ## Défis visés
 
