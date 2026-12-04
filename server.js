@@ -186,4 +186,10 @@ app.use((req, res) => {
   res.status(404).type('text').send('Introuvable');
 });
 
-app.listen(PORT, () => console.log(`L'Archive écoute sur http://localhost:${PORT}`));
+// Chez alwaysdata, l'application doit écouter sur l'adresse fournie par la variable IP.
+// (HOST n'est pas lu : certains shells, comme zsh, y mettent le nom de la machine.)
+// En local, sans cette variable, on écoute sur toutes les interfaces comme avant.
+const LISTEN_HOST = process.env.IP;
+const onListen = () => console.log(`L'Archive écoute sur http://${LISTEN_HOST || 'localhost'}:${PORT}`);
+if (LISTEN_HOST) app.listen(PORT, LISTEN_HOST, onListen);
+else app.listen(PORT, onListen);

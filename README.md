@@ -31,7 +31,12 @@ npm start
 Variables d'environnement facultatives :
 - `PORT` : port d'écoute (3000 par défaut) ;
 - `BASE_URL` : URL publique utilisée dans les balises Open Graph ;
-- `DATA_DIR` : dossier du fichier de statistiques (`./data` par défaut).
+- `DATA_DIR` : dossier du fichier de statistiques (`./data` par défaut) ;
+- `IP` : adresse d'écoute (fournie par l'hébergeur ; sans elle, toutes les interfaces).
+
+## Déploiement
+
+Chaque push sur `main` du dépôt GitLab lance `.gitlab-ci.yml` : vérification du site, puis déploiement automatique sur alwaysdata. Mise en place pas à pas : [docs/deploiement.md](docs/deploiement.md).
 
 ## Architecture
 
