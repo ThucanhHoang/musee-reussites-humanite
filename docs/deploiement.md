@@ -62,14 +62,22 @@ ssh-keyscan ssh-<compte>.alwaysdata.net
 3. Ajouter le dépôt GitLab comme second remote et y pousser `main` :
 
 ```powershell
-git remote add gitlab https://gitlab.com/<utilisateur>/<projet>.git
+git remote add gitlab https://forge.iut-larochelle.fr/hbrignon/musee-reussites-humanite.git
 ```
 
 ```powershell
 git push gitlab main
 ```
 
-GitHub reste le remote `origin`. Pour publier, pousser sur les deux : `git push origin main`, puis `git push gitlab main`.
+GitHub reste le remote `origin`. Pour qu'un seul `git push origin main` publie sur les deux dépôts, ajouter les deux adresses d'envoi à `origin` (réglage local, à faire une fois par poste) :
+
+```powershell
+git remote set-url --add --push origin https://github.com/ThucanhHoang/musee-reussites-humanite.git
+```
+
+```powershell
+git remote set-url --add --push origin https://forge.iut-larochelle.fr/hbrignon/musee-reussites-humanite.git
+```
 
 ## 4. Vérifier
 
