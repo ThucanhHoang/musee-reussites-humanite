@@ -22,7 +22,7 @@ Cette règle est appliquée par le serveur lui-même. Chaque réponse envoie une
 | **Données** | Jour, chemin de la page (ex. `/salle/espace`), domaine du site d'origine (ex. `bsky.app`, sans l'adresse complète) | Adresse IP, date, page demandée, navigateur |
 | **Ce qui n'est pas collecté** | Ni adresse IP, ni identifiant, ni cookie, ni script dans le navigateur. Un visiteur ne peut pas être suivi d'une page à l'autre. Les robots sont exclus. | — |
 | **Base légale** | Intérêt légitime (art. 6.1.f RGPD) | Intérêt légitime (art. 6.1.f RGPD) |
-| **Durée** | 13 mois, puis suppression automatique (`lib/stats.js`, `RETENTION_DAYS = 395`) | [DURÉE DES JOURNAUX — À FIXER DANS ALWAYSDATA] |
+| **Durée** | 13 mois, puis suppression automatique (`lib/stats.js`, `RETENTION_DAYS = 395`) | 365 jours, puis suppression automatique (réglage du compte alwaysdata, Avancé > Logs) |
 | **Destinataires** | Chiffres agrégés publics sur `/stats` ; fichier stocké chez l'hébergeur | alwaysdata (Paris, France) |
 | **Transfert hors UE** | Aucun | Aucun |
 
