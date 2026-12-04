@@ -1,0 +1,54 @@
+{
+  "total": 7,
+  "items": [
+    {
+      "id": "horloge",
+      "zone": "Hall",
+      "nature": "comportement",
+      "title": "TCdob3Jsb2dlIHF1aSByZWN1bGU=",
+      "explanation": "RGUgdGVtcHMgZW4gdGVtcHMsIGwnaG9ybG9nZSBkdSBoYWxsIHJlY3VsZSBkZSBxdWVscXVlcyBzZWNvbmRlcyA6IGxlIHRlbXBzIGRlIGwnQXJjaGl2ZSBuJ2VzdCBwbHVzIGZpYWJsZS4="
+    },
+    {
+      "id": "plan",
+      "zone": "Plan",
+      "nature": "contradiction",
+      "title": "TGUgcGxhbiBxdWkgc2FpdCBtYWwgY29tcHRlcg==",
+      "explanation": "TGUgcGxhbiBhbm5vbmNlIMKrIGxlcyA1IHNhbGxlcyBkZSBsJ0FyY2hpdmUgwrsgbWFpcyBlbiBsaXN0ZSA2LCBsYSBzaXhpw6htZSDDqXRhbnQgbnVtw6lyb3TDqWUgY29tbWUgbGVzIGF1dHJlcy4="
+    },
+    {
+      "id": "arnm-annee",
+      "zone": "Salle Santé",
+      "nature": "contradiction",
+      "title": "VW5lIGFubsOpZSBkZSB0cm9wIGRhbnMgbGUgcGFzc8Op",
+      "explanation": "TGEgdmlnbmV0dGUgZGVzIHZhY2NpbnMgw6AgQVJOIG1lc3NhZ2VyIGFmZmljaGUgMjAwMiwgYWxvcnMgcXVlIGxldXIgY2FydGVsIGluZGlxdWUgMjAyMC4="
+    },
+    {
+      "id": "ciment-naissance",
+      "zone": "Salle Climat",
+      "nature": "contradiction",
+      "title": "VW5lIGludmVudHJpY2UgcGFzIGVuY29yZSBuw6ll",
+      "explanation": "SW7DqHMgTW9yZWF1IGF1cmFpdCBpbnZlbnTDqSBsZSBjaW1lbnQgcXVpIHJlc3BpcmUgw6AgbCdlbnZlcnMgZW4gMjAzMeKApiBhbG9ycyBxdSdlbGxlIGVzdCBuw6llIGVuIDIwMzUu"
+    },
+    {
+      "id": "trou-noir-carre",
+      "zone": "Salle Espace",
+      "nature": "visuelle",
+      "title": "VW4gdHJvdSBub2lyIHBhcyBzaSByb25k",
+      "explanation": "TGUgY2FydGVsIHBhcmxlIGQndW4gYW5uZWF1IGRlIGx1bWnDqHJlLCBtYWlzIGwnaW1hZ2UgcmVzdGF1csOpZSBtb250cmUgdW4gYW5uZWF14oCmIHByZXNxdWUgY2FycsOpLg=="
+    },
+    {
+      "id": "footer",
+      "zone": "Salle Société",
+      "nature": "contradiction",
+      "title": "VW4gY29weXJpZ2h0IHZlbnUgZHUgcGFzc8Op",
+      "explanation": "UGFydG91dCwgbGUgcGllZCBkZSBwYWdlIGluZGlxdWUgwqkgMjA0Niwgc2F1ZiBkYW5zIGxhIHNhbGxlIFNvY2nDqXTDqSBvw7kgaWwgYWZmaWNoZSDCqSAyMDI2Lg=="
+    },
+    {
+      "id": "memo",
+      "zone": "Mémo",
+      "nature": "comportement",
+      "title": "TGUgZ2FyZGllbiBxdWkgbmUgZG9ydCBqYW1haXM=",
+      "explanation": "TcOpbW8gYWZmaXJtZSB2ZWlsbGVyIMKrIHNhbnMgamFtYWlzIGRvcm1pciBkZXB1aXMgMjAwNiDCuywgcHVpcyBhdm91ZSBzJ8OqdHJlIGVuZG9ybWkgcXVhbmQgdm91cyByZXN0ZXogaW5hY3RpZi4="
+    }
+  ]
+}

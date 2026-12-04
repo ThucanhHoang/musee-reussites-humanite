@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="theme-color" content="#0d1020">
+  <meta name="room-color" content="{{roomColor}}">
+  <link rel="canonical" href="{{url}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="L'Archive qui s'efface">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="{{ogImage}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body data-page="{{page}}" data-id="{{id}}">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="L'Archive qui s'efface, retour au hall">
+      <img src="/assets/img/logo.svg" alt="" width="40" height="40">
+      <span class="brand-text">L'Archive <em>qui s'efface</em></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-list">
+        <li><a href="/">Hall</a></li>
+        <li><a href="/plan">Plan</a></li>
+        <li><a href="/enquete">Carnet d'enquête <span class="badge-count" data-anomaly-count></span></a></li>
+        <li><a href="/aide">Aide</a></li>
+      </ul>
+    </nav>
+    <div class="restoration-meter" data-global-progress aria-live="off"></div>
+  </header>
+
+  <main id="main" tabindex="-1">{{main}}</main>
+
+  <footer class="site-footer">
+    <p>© {{footerYear}} L'Archive qui s'efface · Un projet Nuit de l'Info 2026</p>
+    <ul class="footer-links">
+      <li><a href="/mentions-legales">Mentions légales</a></li>
+      <li><a href="/confidentialite">Confidentialité</a></li>
+      <li><a href="/stats">Statistiques</a></li>
+      <li><button type="button" class="link-button" data-reset-all>Effacer mes données</button></li>
+    </ul>
+  </footer>
+
+  <div id="mascot-root"></div>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <noscript><p class="noscript">L'Archive a besoin de JavaScript pour restaurer les souvenirs. Les pages légales restent lisibles sans.</p></noscript>
+</body>
+</html>

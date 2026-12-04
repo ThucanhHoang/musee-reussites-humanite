@@ -1,0 +1,14 @@
+[
+  { "phrase": "Éditer l'ADN ? Impossible.", "invention": "CRISPR-Cas9", "year": 2012 },
+  { "phrase": "Un vaccin, c'est 10 ans minimum.", "invention": "Vaccins à ARN messager", "year": 2020 },
+  { "phrase": "On ne verra jamais un trou noir.", "invention": "Image de M87* par l'EHT", "year": 2019 },
+  { "phrase": "Les ondes gravitationnelles sont indétectables.", "invention": "Détection LIGO-Virgo", "year": 2015 },
+  { "phrase": "Une fusée ne peut pas atterrir debout.", "invention": "Premier atterrissage d'un étage orbital", "year": 2015 },
+  { "phrase": "Le solaire ne sera jamais rentable.", "invention": "Solaire moins cher que le charbon", "year": 2020 },
+  { "phrase": "Une machine ne battra jamais un champion de go.", "invention": "AlphaGo bat Lee Sedol", "year": 2016 },
+  { "phrase": "La forme des protéines restera un mystère.", "invention": "AlphaFold", "year": 2020 },
+  { "phrase": "Une voiture sans conducteur, jamais.", "invention": "Premiers taxis autonomes commerciaux", "year": 2018 },
+  { "phrase": "Un écran tactile, inutilisable pour un aveugle.", "invention": "Lecteur d'écran VoiceOver sur smartphone", "year": 2009 },
+  { "phrase": "Un ordinateur pour chaque élève ? Trop cher.", "invention": "Raspberry Pi à 35 $", "year": 2012 },
+  { "phrase": "Tous les pays d'accord sur le climat ? Utopie.", "invention": "Accord de Paris", "year": 2015 }
+]

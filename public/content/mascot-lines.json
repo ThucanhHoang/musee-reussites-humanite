@@ -1,0 +1,34 @@
+{
+  "levels": {
+    "1": "Discret",
+    "2": "Normal",
+    "3": "Bavard",
+    "4": "Insistant"
+  },
+  "cooldownSeconds": { "1": 4, "2": 8, "3": 5, "4": 1 },
+  "lines": [
+    { "event": "first-visit", "level": 2, "texts": ["Bonjour ! Je suis Mémo, gardien de l'Archive. Je veille sur elle sans jamais dormir depuis 2006."] },
+    { "event": "room:enter:hall", "level": 3, "texts": ["Bienvenue dans le hall. Choisissez une salle, je vous suis.", "Le hall est calme… un peu trop calme. Gardez l'œil ouvert."] },
+    { "event": "room:enter:sante", "level": 2, "texts": ["Salle Santé : ici, on a appris à réécrire le vivant. Commencez par les ciseaux à ADN !"] },
+    { "event": "room:enter:climat", "level": 2, "texts": ["Salle Climat : des accords, du soleil et un ciment qui respire à l'envers."] },
+    { "event": "room:enter:espace", "level": 2, "texts": ["Salle Espace : on y a entendu l'Univers vibrer. Ouvrez grand les yeux."] },
+    { "event": "room:enter:societe", "level": 2, "texts": ["Salle Société : les inventions qui nous relient les uns aux autres."] },
+    { "event": "room:enter:insolite", "level": 2, "texts": ["Salle Insolite, ma préférée : parapluies-chargeurs et chaussettes inséparables !"] },
+    { "event": "room:enter:prejuges", "level": 2, "texts": ["Le mur des préjugés ! Chaque brique est un « c'est impossible ». Faites-les mentir."] },
+    { "event": "artwork:open", "level": 2, "texts": ["Ce souvenir est sous le mur d'oubli. Cassez-le, ou demandez-moi de l'aide.", "Astuce : la balle part plus à gauche si elle touche la gauche de la raquette."] },    { "event": "page:plan", "level": 2, "texts": ["Voici le plan de l'Archive. Besoin que je vous dise par où commencer ?"] },
+    { "event": "page:enquete", "level": 2, "texts": ["Votre carnet d'enquête. Si vous séchez, je peux vous souffler une piste."] },
+    { "event": "room:again", "level": 3, "texts": ["Re-bonjour ! Il reste du travail dans cette salle.", "Encore ici ? Je peux vous aiguiller si vous voulez."] },
+    { "event": "game:start", "level": 2, "texts": ["Flèches gauche et droite pour bouger, Espace pour lancer. Allez !", "Visez les coins : une balle qui passe derrière le mur casse plein de briques d'un coup."] },
+    { "event": "game:tip", "level": 2, "texts": ["Astuce : si la balle touche le bord de la raquette, elle repart en biais. Le centre la renvoie tout droit.", "Gardez la raquette sous la balle et anticipez : regardez où elle va, pas où elle est.", "Essayez d'ouvrir un trou sur un côté : la balle ira nettoyer le haut du mur toute seule."] },
+    { "event": "game:stalled", "level": 2, "texts": ["La balle tourne en rond… Frappez-la avec le bord de la raquette pour changer son angle.", "Vingt secondes sans brique ! Décalez la raquette pour viser un autre coin du mur."] },
+    { "event": "game:first-loss", "level": 1, "texts": ["Raté ! Les briques cassées restent cassées. Je peux ralentir la balle si vous voulez."] },
+    { "event": "game:lost", "level": 2, "texts": ["Raté ! Pas grave, les briques cassées restent cassées.", "Le mur résiste… mais il est déjà fissuré."] },
+    { "event": "game:help", "level": 1, "texts": ["Deux parties perdues sur ce souvenir. Je peux ralentir la balle, ou le restaurer pour vous."] },
+    { "event": "artwork:restored", "level": 1, "texts": ["Souvenir restauré ! Plus que {remaining} dans cette salle.", "Bravo ! L'Archive se souvient. Encore {remaining} à restaurer ici."] },
+    { "event": "room:complete", "level": 1, "texts": ["Salle {room} entièrement restaurée ! Votre certificat vous attend."] },
+    { "event": "anomaly:found", "level": 1, "texts": ["Bien vu ! Une anomalie de plus dans le carnet ({found}/{total}).", "Vous l'avez repérée ! La réalité se recoud un peu ({found}/{total})."] },
+    { "event": "anomaly:miss", "level": 3, "texts": ["Ça me semble normal… mais continuez de chercher !"] },
+    { "event": "user:idle", "level": 2, "texts": ["Hmm ? Pardon… je m'étais endormi. Il reste {left} souvenirs à restaurer."] },
+    { "event": "insistent", "level": 4, "texts": ["Vous êtes sûr de vouloir faire ça ?", "Il semblerait que vous visitiez un musée. Voulez-vous de l'aide ?", "Coucou ! Toujours là ! Je ne vous lâche pas !", "Saviez-vous que je peux parler ENCORE plus ?"] }
+  ]
+}

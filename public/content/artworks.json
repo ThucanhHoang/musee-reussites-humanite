@@ -1,0 +1,223 @@
+[
+  {
+    "id": "crispr",
+    "room": "sante",
+    "title": "Les ciseaux à ADN (CRISPR-Cas9)",
+    "year": 2012,
+    "inventors": "Emmanuelle Charpentier et Jennifer Doudna",
+    "description": "Un outil moléculaire qui permet de couper et modifier l'ADN avec une précision inédite. Il ouvre la voie à des traitements de maladies génétiques et vaut à ses inventrices le prix Nobel de chimie 2020.",
+    "kind": "reelle",
+    "motif": "helix",
+    "alt": "Une double hélice d'ADN coupée en son milieu par une paire de ciseaux stylisée."
+  },
+  {
+    "id": "arnm",
+    "room": "sante",
+    "title": "Les vaccins à ARN messager",
+    "year": 2020,
+    "cardYear": 2002,
+    "inventors": "Katalin Karikó, Drew Weissman et des milliers de chercheuses et chercheurs",
+    "description": "Des vaccins mis au point en moins d'un an, grâce à des décennies de recherche patiente sur l'ARN messager. Une course contre la montre gagnée par la science ouverte.",
+    "kind": "reelle",
+    "motif": "drop",
+    "alt": "Une goutte stylisée contenant un brin d'ARN ondulé."
+  },
+  {
+    "id": "alphafold",
+    "room": "sante",
+    "title": "AlphaFold, le plieur de protéines",
+    "year": 2020,
+    "inventors": "Équipe DeepMind (Demis Hassabis, John Jumper et al.)",
+    "description": "Une intelligence artificielle capable de prédire la forme en 3D des protéines, un problème resté ouvert pendant cinquante ans. Ses prédictions sont publiées en libre accès pour les chercheurs du monde entier.",
+    "kind": "reelle",
+    "motif": "fold",
+    "alt": "Un ruban de protéine replié en spirales colorées."
+  },
+  {
+    "id": "grippe-universelle",
+    "room": "sante",
+    "title": "Le vaccin universel contre la grippe",
+    "year": 2034,
+    "inventors": "Consortium Hippocrate (12 laboratoires publics)",
+    "description": "Une seule injection qui protège contre toutes les souches de grippe pendant dix ans, produite sans brevet et distribuée gratuitement dans 190 pays.",
+    "kind": "futur",
+    "motif": "shield",
+    "alt": "Un bouclier rond orné d'une croix médicale."
+  },
+  {
+    "id": "accord-paris",
+    "room": "climat",
+    "title": "L'Accord de Paris",
+    "year": 2015,
+    "inventors": "195 délégations réunies à la COP21",
+    "description": "Pour la première fois, presque tous les pays du monde s'engagent ensemble à limiter le réchauffement climatique bien en dessous de 2 °C.",
+    "kind": "reelle",
+    "motif": "globe",
+    "alt": "Un globe terrestre entouré de mains qui se rejoignent."
+  },
+  {
+    "id": "solaire",
+    "room": "climat",
+    "title": "Le soleil devenu bon marché",
+    "year": 2020,
+    "inventors": "Des milliers d'ingénieurs, d'ouvriers et d'industriels",
+    "description": "En dix ans, le prix de l'électricité solaire est divisé par dix : dans la plupart des pays, elle devient moins chère que celle du charbon.",
+    "kind": "reelle",
+    "motif": "sun",
+    "alt": "Un soleil rayonnant au-dessus d'une rangée de panneaux solaires."
+  },
+  {
+    "id": "ciment-carbone",
+    "room": "climat",
+    "title": "Le ciment qui respire à l'envers",
+    "year": 2031,
+    "inventors": "Inès Moreau (née en 2035) et le collectif Béton Vivant",
+    "description": "Un ciment qui absorbe du CO₂ en séchant au lieu d'en émettre. Les villes deviennent des puits de carbone, un trottoir après l'autre.",
+    "kind": "futur",
+    "motif": "blocks",
+    "alt": "Des blocs de ciment empilés d'où s'échappent des bulles vertes."
+  },
+  {
+    "id": "grande-haie",
+    "room": "climat",
+    "title": "La Grande Haie",
+    "year": 2038,
+    "inventors": "Les élèves de 40 000 écoles",
+    "description": "Chaque classe plante et entretient sa portion de haie : un million de kilomètres de corridors pour la biodiversité, cartographiés par les enfants eux-mêmes.",
+    "kind": "futur",
+    "motif": "tree",
+    "alt": "Une rangée d'arbustes stylisés formant une longue haie."
+  },
+  {
+    "id": "ondes-gravitationnelles",
+    "room": "espace",
+    "title": "Le chant de l'espace-temps",
+    "year": 2015,
+    "inventors": "Collaborations LIGO et Virgo",
+    "description": "Première détection directe des ondes gravitationnelles, émises par la fusion de deux trous noirs il y a 1,3 milliard d'années. Einstein les avait prédites cent ans plus tôt.",
+    "kind": "reelle",
+    "motif": "wave",
+    "alt": "Des ondes concentriques se propageant autour de deux points brillants."
+  },
+  {
+    "id": "trou-noir",
+    "room": "espace",
+    "title": "La première image d'un trou noir",
+    "year": 2019,
+    "inventors": "Event Horizon Telescope (plus de 200 chercheurs)",
+    "description": "Huit radiotélescopes répartis sur la Terre forment un œil géant et révèlent un anneau de lumière autour de l'ombre du trou noir M87*.",
+    "kind": "reelle",
+    "motif": "ring",
+    "alt": "Un anneau de lumière orangée entourant une ombre noire."
+  },
+  {
+    "id": "atterrissage-fusee",
+    "room": "espace",
+    "title": "La fusée qui revient se poser",
+    "year": 2015,
+    "inventors": "Équipes d'ingénierie de SpaceX",
+    "description": "Pour la première fois, le premier étage d'une fusée orbitale revient se poser à la verticale. Les lanceurs réutilisables font chuter le coût d'accès à l'espace.",
+    "kind": "reelle",
+    "motif": "rocket",
+    "alt": "Une fusée se posant verticalement sur une plateforme."
+  },
+  {
+    "id": "base-lunaire",
+    "room": "espace",
+    "title": "La base lunaire des étudiants",
+    "year": 2039,
+    "inventors": "Agences spatiales de 30 pays",
+    "description": "Une base scientifique internationale au pôle Sud de la Lune, dont une partie des expériences est pilotée à distance par des étudiants du monde entier.",
+    "kind": "futur",
+    "motif": "moon",
+    "alt": "Un croissant de lune avec un petit dôme lumineux posé à sa surface."
+  },
+  {
+    "id": "be-my-eyes",
+    "room": "societe",
+    "title": "Des yeux prêtés par vidéo",
+    "year": 2015,
+    "inventors": "Hans Jørgen Wiberg",
+    "description": "Une application qui met en relation des personnes aveugles ou malvoyantes avec des bénévoles voyants, en appel vidéo, pour lire une étiquette ou trouver une porte.",
+    "kind": "reelle",
+    "motif": "eye",
+    "alt": "Un œil stylisé à l'intérieur d'un écran de téléphone."
+  },
+  {
+    "id": "raspberry-pi",
+    "room": "societe",
+    "title": "L'ordinateur à 35 dollars",
+    "year": 2012,
+    "inventors": "Fondation Raspberry Pi",
+    "description": "Un ordinateur grand comme une carte de crédit, pensé pour que chaque élève puisse apprendre à programmer. Plus de 60 millions d'exemplaires vendus.",
+    "kind": "reelle",
+    "motif": "chip",
+    "alt": "Une petite carte électronique verte avec ses composants."
+  },
+  {
+    "id": "reparabilite",
+    "room": "societe",
+    "title": "L'indice de réparabilité",
+    "year": 2021,
+    "inventors": "Loi anti-gaspillage (France) et associations de réparation",
+    "description": "Une note sur 10 affichée sur les appareils électroniques pour savoir s'ils se réparent facilement. Réparer redevient un réflexe.",
+    "kind": "reelle",
+    "motif": "gear",
+    "alt": "Un engrenage et une clé à molette croisés."
+  },
+  {
+    "id": "signes-en-direct",
+    "room": "societe",
+    "title": "Les signes en direct",
+    "year": 2029,
+    "inventors": "Collectif Mains Libres",
+    "description": "Une traduction en temps réel de la langue des signes, intégrée à tous les appels vidéo, conçue avec et par des personnes sourdes.",
+    "kind": "futur",
+    "motif": "hands",
+    "alt": "Deux mains qui signent, entourées de petites bulles de dialogue."
+  },
+  {
+    "id": "feuille-artificielle",
+    "room": "insolite",
+    "title": "La feuille artificielle",
+    "year": 2011,
+    "inventors": "Daniel Nocera et son équipe",
+    "description": "Une fine plaque de silicium qui, plongée dans l'eau et exposée au soleil, produit de l'hydrogène, comme une feuille fait la photosynthèse.",
+    "kind": "reelle",
+    "motif": "leaf",
+    "alt": "Une feuille d'arbre au motif de circuit électronique."
+  },
+  {
+    "id": "parapluie",
+    "room": "insolite",
+    "title": "Le parapluie-chargeur",
+    "year": 2028,
+    "inventors": "Lucien Ferrand, prix Lépine 2028",
+    "description": "La toile capte l'énergie des gouttes de pluie pour recharger un téléphone. Enfin une bonne raison d'aimer les averses.",
+    "kind": "futur",
+    "motif": "umbrella",
+    "alt": "Un parapluie ouvert sous des gouttes, relié à un éclair."
+  },
+  {
+    "id": "frigo-anti-gaspi",
+    "room": "insolite",
+    "title": "Le frigo anti-gaspi",
+    "year": 2030,
+    "inventors": "Coopérative Zéro Miette",
+    "description": "Un réfrigérateur qui repère les aliments proches de leur date limite et propose chaque soir une recette pour les cuisiner.",
+    "kind": "futur",
+    "motif": "fridge",
+    "alt": "Un réfrigérateur ouvert dont sort une bulle contenant une recette."
+  },
+  {
+    "id": "chaussettes",
+    "room": "insolite",
+    "title": "Les chaussettes inséparables",
+    "year": 2033,
+    "inventors": "Margot et Yanis Belkacem, prix Lépine 2033",
+    "description": "Des chaussettes à fil aimanté qui se retrouvent toutes seules à la sortie de la machine à laver. Le plus vieux mystère domestique enfin résolu.",
+    "kind": "futur",
+    "motif": "sock",
+    "alt": "Deux chaussettes accrochées l'une à l'autre par un petit aimant."
+  }
+]
