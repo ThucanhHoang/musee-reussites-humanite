@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sante",
+    "number": 1,
+    "title": "Santé",
+    "subtitle": "Soigner plus vite, plus loin, pour tout le monde",
+    "intro": "Des ciseaux à ADN aux vaccins écrits en quelques semaines : vingt ans pendant lesquels la médecine a appris à lire, puis à réécrire, le vivant.",
+    "color": "#e0607e"
+  },
+  {
+    "id": "climat",
+    "number": 2,
+    "title": "Climat",
+    "subtitle": "Réparer la maison commune",
+    "intro": "Accords historiques, énergies devenues bon marché, matériaux qui respirent à l'envers : l'Humanité a fini par se retrousser les manches.",
+    "color": "#3fae7a"
+  },
+  {
+    "id": "espace",
+    "number": 3,
+    "title": "Espace",
+    "subtitle": "Écouter et regarder l'Univers",
+    "intro": "On a entendu l'espace-temps vibrer, photographié l'ombre d'un trou noir et appris aux fusées à revenir se poser.",
+    "color": "#6b7cff"
+  },
+  {
+    "id": "societe",
+    "number": 4,
+    "title": "Société",
+    "subtitle": "Inventer pour vivre ensemble",
+    "intro": "Les plus belles inventions ne sont pas toujours les plus compliquées : parfois, il suffit de relier les bonnes personnes.",
+    "color": "#f0a23b"
+  },
+  {
+    "id": "insolite",
+    "number": 5,
+    "title": "Insolite",
+    "subtitle": "Le cabinet des génies un peu fous",
+    "intro": "Lauréats du concours Lépine, bricoleurs du dimanche et hasards heureux : la preuve qu'une idée bizarre peut changer le quotidien.",
+    "color": "#c46ee0"
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "items": [
+    {
+      "anomaly": "horloge",
+      "pages": [
+        "/"
+      ],
+      "pageLabel": "le hall",
+      "levels": [
+        "VW5lIGFub21hbGllIHNlIGNhY2hlIGRhbnMgbGUgaGFsbC4=",
+        "TGUgdGVtcHMgZXN0LWlsIHZyYWltZW50IGZpYWJsZSBpY2kgPyBSZWdhcmRleiBjZSBxdWkgYm91Z2UgZGFucyBsZSBoYWxsLg==",
+        "Rml4ZXogbCdob3Jsb2dlIGR1IGhhbGwgdW5lIGRpemFpbmUgZGUgc2Vjb25kZXMsIGV0IGNvbXB0ZXogYmllbiBjaGFxdWUgc2Vjb25kZS4="
+      ]
+    },
+    {
+      "anomaly": "plan",
+      "pages": [
+        "/plan"
+      ],
+      "pageLabel": "le plan de l'Archive",
+      "levels": [
+        "TGUgcGxhbiBkZSBsJ0FyY2hpdmUgY2FjaGUgcXVlbHF1ZSBjaG9zZS4=",
+        "Q29tcGFyZXogY2UgcXVlIGxlIHBsYW4gYW5ub25jZSBldCBjZSBxdSdpbCBtb250cmUgcsOpZWxsZW1lbnQu",
+        "Q29tcHRleiBsZXMgc2FsbGVzIGxpc3TDqWVzIHN1ciBsZSBwbGFuLCBwdWlzIHJlbGlzZXogc2EgcGhyYXNlIGQnaW50cm9kdWN0aW9uLg=="
+      ]
+    },
+    {
+      "anomaly": "arnm-annee",
+      "pages": [
+        "/salle/sante",
+        "/oeuvre/arnm"
+      ],
+      "pageLabel": "la salle Santé",
+      "levels": [
+        "VW5lIGFub21hbGllIHNlIGNhY2hlIGRhbnMgbGEgc2FsbGUgU2FudMOpLiBSZXN0YXVyZXogc2VzIMWTdXZyZXMgcG91ciBsaXJlIGxldXJzIGNhcnRlbHMu",
+        "VW5lIG3Dqm1lIMWTdXZyZSBuZSBzZW1ibGUgcGFzIGRhdGVyIGRlIGxhIG3Dqm1lIGFubsOpZSBwYXJ0b3V0IGRhbnMgbGEgc2FsbGUu",
+        "Q29tcGFyZXogbCdhbm7DqWUgYWZmaWNow6llIHNvdXMgY2hhcXVlIHZpZ25ldHRlIGRlIGxhIHNhbGxlIGF2ZWMgY2VsbGUgZHUgY2FydGVsIGRlIGwnxZN1dnJlLg=="
+      ]
+    },
+    {
+      "anomaly": "ciment-naissance",
+      "pages": [
+        "/salle/climat",
+        "/oeuvre/ciment-carbone"
+      ],
+      "pageLabel": "la salle Climat",
+      "levels": [
+        "VW5lIGFub21hbGllIHNlIGNhY2hlIGRhbnMgbGEgc2FsbGUgQ2xpbWF0LiBSZXN0YXVyZXogc2VzIMWTdXZyZXMgcG91ciBsaXJlIGxldXJzIGNhcnRlbHMu",
+        "TGlzZXogbGVzIGNhcnRlbHMganVzcXUnw6AgbGEgbGlnbmUgwqsgw4AgbCdvcmlnaW5lIMK7IDogcXVpIGEgaW52ZW50w6kgcXVvaSwgZXQgcXVhbmQgPw==",
+        "TCd1bmUgZGVzIHBlcnNvbm5lcyBjaXTDqWVzIGF2YWl0IHVuIMOiZ2XigKYgdHLDqHMgc3VycHJlbmFudCBhdSBtb21lbnQgZGUgc29uIGludmVudGlvbi4gQ29tcGFyZXogbGVzIGRhdGVzLg=="
+      ]
+    },
+    {
+      "anomaly": "trou-noir-carre",
+      "pages": [
+        "/salle/espace",
+        "/oeuvre/trou-noir"
+      ],
+      "pageLabel": "la salle Espace",
+      "levels": [
+        "VW5lIGFub21hbGllIHNlIGNhY2hlIGRhbnMgbGEgc2FsbGUgRXNwYWNlLiBFbGxlIG4nYXBwYXJhw650IHF1J3VuZSBmb2lzIHVuIHNvdXZlbmlyIHJlc3RhdXLDqS4=",
+        "Q29tcGFyZXogY2UgcXVlIHJhY29udGUgdW4gY2FydGVsIGF2ZWMgY2UgcXVlIG1vbnRyZSBzb24gaW1hZ2Uu",
+        "VW5lIGltYWdlIGNlbnPDqWUgbW9udHJlciB1biBhbm5lYXUgZGUgbHVtacOocmXigKYgYS10LWVsbGUgdnJhaW1lbnQgbGEgYm9ubmUgZm9ybWUgPw=="
+      ]
+    },
+    {
+      "anomaly": "footer",
+      "pages": [
+        "/salle/societe"
+      ],
+      "pageLabel": "la salle Société",
+      "levels": [
+        "VW5lIGFub21hbGllIHNlIGNhY2hlIGRhbnMgbGEgc2FsbGUgU29jacOpdMOpLg==",
+        "TmUgcmVnYXJkZXogcGFzIHNldWxlbWVudCBsZXMgxZN1dnJlcyA6IGRlc2NlbmRleiB0b3V0IGVuIGJhcyBkZSBsYSBwYWdlLg==",
+        "Q29tcGFyZXogbGUgcGllZCBkZSBwYWdlIGRlIGxhIHNhbGxlIFNvY2nDqXTDqSBhdmVjIGNlbHVpIGRlcyBhdXRyZXMgcGFnZXMu"
+      ]
+    },
+    {
+      "anomaly": "memo",
+      "pages": [
+        "*"
+      ],
+      "pageLabel": "moi, Mémo",
+      "levels": [
+        "RXQgc2kgbCd1bmUgZGVzIGFub21hbGllcywgYyfDqXRhaXTigKYgbW9pID8=",
+        "U291dmVuZXotdm91cyBkZSBjZSBxdWUgamUgdm91cyBhaSBkaXQgZW4gYXJyaXZhbnQuIFB1aXMgbGFpc3Nlei1tb2kgdHJhbnF1aWxsZSB1biBtb21lbnQu",
+        "TmUgdG91Y2hleiDDoCByaWVuIHBlbmRhbnQgNDUgc2Vjb25kZXMsIMOpY291dGV6IGNlIHF1ZSBqZSBkaXMsIGNvbXBhcmV6IGF2ZWMgbWEgcHLDqXNlbnRhdGlvbuKApiBwdWlzIHNpZ25hbGV6LW1vaSBlbiBtb2RlIGVucXXDqnRlLg=="
+      ]
+    }
+  ]
+}
