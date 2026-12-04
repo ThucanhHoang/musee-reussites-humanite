@@ -16,7 +16,7 @@ Nous sommes en 2046 et la mémoire de l'Archive s'efface : un mur d'oubli recouv
 | Capgemini, « Casse-site » | Le mur d'oubli à casser sur chaque œuvre, et la salle bonus « Le mur des préjugés » |
 | CESI Saint-Nazaire, « Bug dans la matrice » | 7 anomalies cachées, carnet d'enquête (`/enquete`). Voir la section [Anomalies](#anomalies-à-lire-après-lévaluation) |
 | CESI Arras, « Mascotte d'antan » | Mémo, en bas à droite de chaque page. Voir la section [Mascotte](#mascotte) |
-| IUT Bayonne, « Conforme by design » | `/mentions-legales`, `/confidentialite`, `/stats`, partage sans traceur, aucun cookie. Dossier : [docs/conformite.md](docs/conformite.md) |
+| IUT Bayonne, « Conforme by design » | `/mentions-legales`, `/confidentialite`, `/stats`, partage sans traceur, aucun cookie. Dossier : [docs/conformite.pdf](docs/conformite.pdf) (source : [docs/conformite.md](docs/conformite.md)) |
 | Brandak | Introduction (3 écrans), carnet d'enquête vide, page 404, salle non restaurée (design détourné), aperçu de lien du hall, carte de Mémo sur le certificat. Voir [docs/note-brandak.md](docs/note-brandak.md) |
 
 ## Mascotte

@@ -54,3 +54,16 @@ Les autres pages (salles, œuvres, mur des préjugés) gardent une image d'aper�
 - Les designs reprennent les trois couleurs du site et son logo ; aucune couleur n'est étrangère au thème sombre et or.
 - Les illustrations sont posées sur un fond clair à coins arrondis. Elles forment comme des « cartels » lumineux dans le musée sombre, comme les œuvres restaurées.
 - Toutes les images sont servies depuis notre propre domaine : aucune requête vers Brandak n'est faite pendant la visite.
+
+## Captures prises sur le site en ligne
+
+Captures faites le 4 décembre 2026 sur <https://psi-champ.alwaysdata.net>, dans un navigateur sans donnée de visite (pour l'introduction), puis avec une visite en cours.
+
+| Design | Capture |
+|---|---|
+| Introduction, étape 1 (première visite du hall) | ![Introduction Brandak](captures/onboarding.jpg) |
+| Carnet d'enquête vide (`/enquete`) | ![Carnet vide](captures/carnet-vide.jpg) |
+| Page 404 « Souvenir introuvable » (`/souvenir-perdu`) | ![Souvenir introuvable](captures/souvenir-introuvable.jpg) |
+| Design détourné « Salle en restauration » (`/salle/insolite`, aucune œuvre restaurée) | ![Salle en restauration](captures/salle-en-restauration.jpg) |
+| Certificat avec la carte de Mémo (salle Espace entièrement restaurée) | ![Certificat](captures/certificat.jpg) |
+| Image d'aperçu de lien du hall (`/og/default.png`) | ![Aperçu de lien](../public/assets/img/brandak/og.png) |

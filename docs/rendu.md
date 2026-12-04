@@ -32,7 +32,7 @@ Jouable à la souris, au doigt ou au clavier (flèches). Après une défaite, M�
 - [Mentions légales](https://psi-champ.alwaysdata.net/mentions-legales) et [politique de confidentialité](https://psi-champ.alwaysdata.net/confidentialite).
 - [Statistiques publiques](https://psi-champ.alwaysdata.net/stats), sans cookie et sans adresse IP.
 - **Visite témoin :** ouvrir [/salle/espace](https://psi-champ.alwaysdata.net/salle/espace), puis recharger [/stats](https://psi-champ.alwaysdata.net/stats). La vue apparaît tout de suite.
-- Dossier de conformité : [docs/conformite.md](conformite.md). Il contient le registre des traitements, l'exemption de consentement, le partage sans traceur et l'audit du site en ligne.
+- Dossier de conformité : [docs/conformite.pdf](conformite.pdf) (source : [conformite.md](conformite.md)). Il contient le registre des traitements, l'exemption de consentement, le partage sans traceur et l'audit du site en ligne.
 
 ## Brandak
 
